@@ -1,0 +1,19 @@
+import HeroSection from '@/components/home/HeroSection';
+import MarqueeStrip from '@/components/home/MarqueeStrip';
+import CategoryGrid from '@/components/home/CategoryGrid';
+import TrendingSection from '@/components/home/TrendingSection';
+import TrustStrip from '@/components/home/TrustStrip';
+import PromoSection from '@/components/home/PromoSection';
+
+export default function HomePage() {
+  return (
+    <>
+      <HeroSection />
+      <MarqueeStrip />
+      <CategoryGrid />
+      <TrendingSection />
+      <TrustStrip />
+      <PromoSection />
+    </>
+  );
+}

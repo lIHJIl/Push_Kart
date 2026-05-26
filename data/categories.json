@@ -1,0 +1,8 @@
+[
+  { "id": "electronics", "name": "Electronics", "icon": "devices" },
+  { "id": "clothing", "name": "Clothing", "icon": "checkroom" },
+  { "id": "home-kitchen", "name": "Home & Kitchen", "icon": "kitchen" },
+  { "id": "toys-games", "name": "Toys & Games", "icon": "toys" },
+  { "id": "beauty", "name": "Beauty", "icon": "spa" },
+  { "id": "grocery", "name": "Grocery", "icon": "local_grocery_store" }
+]
