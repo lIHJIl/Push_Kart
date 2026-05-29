@@ -46,3 +46,24 @@ Thumbs.db
 # TypeScript / JS configuration
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE / Editor Files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Package manager lock files (keep one, ignore others)
+yarn.lock
+pnpm-lock.yaml
+
+# Misc
+*.log
+.cache/
+*.tmp
+*.temp
