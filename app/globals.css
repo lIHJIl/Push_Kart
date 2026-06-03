@@ -218,9 +218,19 @@ input, select, textarea {
   white-space: nowrap;
 }
 
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(100, 149, 237, 0.3);
+}
+
 .btn .material-symbols-outlined,
 .btn .btn-icon {
   font-size: 18px;
+  line-height: 1;
 }
 
 .btn-primary {
@@ -230,6 +240,12 @@ input, select, textarea {
 
 .btn-primary:hover {
   transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(35, 92, 177, 0.25);
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+  box-shadow: none;
 }
 
 .btn-urgency {
@@ -239,6 +255,12 @@ input, select, textarea {
 
 .btn-urgency:hover {
   transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(237, 149, 100, 0.3);
+}
+
+.btn-urgency:active {
+  transform: scale(0.97);
+  box-shadow: none;
 }
 
 .btn-ghost {
@@ -250,6 +272,10 @@ input, select, textarea {
 .btn-ghost:hover {
   background-color: var(--color-surface-soft-blue);
   transform: scale(1.03);
+}
+
+.btn-ghost:active {
+  transform: scale(0.97);
 }
 
 /* ═══════════════════════════════════════════════════════════════════════
@@ -1048,11 +1074,32 @@ input, select, textarea {
 .product-card-image img {
   max-height: 100%;
   object-fit: contain;
-  transition: transform 0.3s ease;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .product-card:hover .product-card-image img {
-  transform: scale(1.05);
+  transform: scale(1.08);
+}
+
+/* Shimmer overlay on hover */
+.product-card-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.product-card:hover .product-card-image::after {
+  opacity: 1;
 }
 
 .wishlist-btn {
@@ -1083,8 +1130,8 @@ input, select, textarea {
 .product-card-body {
   display: flex;
   flex-direction: column;
-  padding: var(--spacing-2);
-  gap: 6px;
+  padding: var(--spacing-2) var(--spacing-2) var(--spacing-3);
+  gap: 8px;
   flex: 1;
 }
 
@@ -1245,6 +1292,50 @@ input, select, textarea {
   accent-color: var(--color-primary);
   margin: 8px 0;
   cursor: pointer;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--color-outline-variant);
+  border-radius: 2px;
+  outline: none;
+}
+
+.price-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 3px solid var(--color-surface-container-lowest);
+  box-shadow: 0 1px 4px rgba(35, 92, 177, 0.3);
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
+}
+
+.price-range-slider::-webkit-slider-thumb:hover {
+  box-shadow: 0 2px 8px rgba(35, 92, 177, 0.45);
+}
+
+.price-range-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 3px solid var(--color-surface-container-lowest);
+  box-shadow: 0 1px 4px rgba(35, 92, 177, 0.3);
+  cursor: pointer;
+}
+
+.price-range-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-outline-variant);
+}
+
+.price-range-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-outline-variant);
 }
 
 .price-range-labels {
@@ -1366,16 +1457,7 @@ input, select, textarea {
   color: var(--color-on-surface-variant);
 }
 
-.sort-select {
-  padding: 8px 32px 8px 12px;
-  border: var(--border-thin);
-  border-radius: var(--radius-component);
-  background-color: var(--color-surface-container-lowest);
-  color: var(--color-on-surface);
-  font-size: 14px;
-  cursor: pointer;
-  appearance: auto;
-}
+
 
 .product-grid {
   display: grid;
@@ -1417,10 +1499,11 @@ input, select, textarea {
   background-color: var(--color-primary);
   border-color: var(--color-primary);
   color: var(--color-on-primary);
+  box-shadow: 0 2px 8px rgba(35, 92, 177, 0.25);
 }
 
 .pagination-btn:disabled {
-  opacity: 0.4;
+  opacity: 0.35;
   cursor: not-allowed;
 }
 
@@ -1513,7 +1596,13 @@ input, select, textarea {
   backdrop-filter: blur(4px);
   color: var(--color-on-surface-variant);
   border: var(--border-thin);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s ease, color 0.2s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.gallery-main:hover .gallery-nav {
+  opacity: 1;
 }
 
 .gallery-nav:hover {
@@ -1560,6 +1649,7 @@ input, select, textarea {
 
 .gallery-thumb.active {
   border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(35, 92, 177, 0.2);
 }
 
 /* Product Info */
@@ -1958,6 +2048,11 @@ input, select, textarea {
   background-color: var(--color-surface-container-lowest);
   border: var(--border-thin);
   border-radius: var(--radius-container);
+  transition: background-color 0.2s ease;
+}
+
+.cart-item:hover {
+  background-color: var(--color-surface-container-low);
 }
 
 .cart-item-image {
@@ -2007,14 +2102,19 @@ input, select, textarea {
 
 .cart-item-delete {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
   color: var(--color-outline);
-  transition: color 0.2s ease;
+  transition: color 0.2s ease, background-color 0.2s ease;
   flex-shrink: 0;
 }
 
 .cart-item-delete:hover {
   color: var(--color-error);
+  background-color: var(--color-error-container);
 }
 
 .cart-item-delete .material-symbols-outlined {
@@ -2033,7 +2133,7 @@ input, select, textarea {
 }
 
 .cart-item-total {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: 700;
   color: var(--color-primary);
 }
@@ -2051,9 +2151,10 @@ input, select, textarea {
   background-color: var(--color-surface-container-lowest);
   border: var(--border-thin);
   border-radius: var(--radius-container);
-  padding: var(--spacing-3);
+  padding: var(--spacing-4);
   position: sticky;
   top: 90px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
 }
 
 .order-summary-title {
@@ -2078,6 +2179,12 @@ input, select, textarea {
   border: var(--border-thin);
   border-radius: var(--radius-component);
   background-color: var(--color-surface-container-lowest);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.promo-input-group:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(100, 149, 237, 0.12);
 }
 
 .promo-input-group .material-symbols-outlined {
@@ -2158,7 +2265,7 @@ input, select, textarea {
 }
 
 .total-value {
-  font-size: 32px;
+  font-size: 36px;
   font-weight: 700;
   color: var(--color-urgency-amber);
 }
@@ -2166,9 +2273,13 @@ input, select, textarea {
 .checkout-btn {
   width: 100%;
   padding: 16px;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   margin-bottom: 12px;
+}
+
+.checkout-btn:hover {
+  box-shadow: 0 6px 20px rgba(237, 149, 100, 0.35);
 }
 
 .security-note {
@@ -2351,6 +2462,7 @@ input, select, textarea {
   border: var(--border-thin);
   border-radius: var(--radius-container);
   padding: var(--spacing-4);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
 }
 
 .form-title {
@@ -2413,8 +2525,12 @@ input, select, textarea {
 }
 
 .form-select {
-  appearance: auto;
+  appearance: none;
   cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23737783' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
 }
 
 .form-textarea {
@@ -2441,4 +2557,125 @@ input, select, textarea {
 .hover-lift:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-hover);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   MICRO-ANIMATIONS & PREMIUM TRANSITIONS (Level 3)
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* Fade In Up — smooth entry for page content */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out both;
+}
+
+/* Staggered delays for grid children */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.1s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.2s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.3s; }
+
+/* Animated Link Underline */
+.animated-link {
+  position: relative;
+  display: inline-block;
+}
+
+.animated-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+.animated-link:hover::after {
+  width: 100%;
+}
+
+/* Focus Visible — global keyboard accessibility ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Smooth card transition refinement */
+.product-card,
+.category-card,
+.trust-item-card,
+.cart-item,
+.contact-channel {
+  transition: transform 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+              box-shadow 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              background-color 0.2s ease;
+}
+
+/* Section Divider — subtle gradient line between sections */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-outline-variant) 20%,
+    var(--color-outline-variant) 80%,
+    transparent
+  );
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+/* Pulse animation for badge emphasis */
+@keyframes subtlePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.badge-low-stock {
+  background-color: var(--color-urgency-amber);
+  animation: subtlePulse 2s ease-in-out infinite;
+}
+
+/* Sort select dropdown polish */
+.sort-select {
+  padding: 8px 36px 8px 12px;
+  border: var(--border-thin);
+  border-radius: var(--radius-component);
+  background-color: var(--color-surface-container-lowest);
+  color: var(--color-on-surface);
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23737783' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  transition: border-color 0.2s ease;
+}
+
+.sort-select:hover {
+  border-color: var(--color-primary);
+}
+
+.sort-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(100, 149, 237, 0.12);
 }

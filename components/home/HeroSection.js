@@ -67,7 +67,7 @@ export default function HeroSection() {
             </g>
           </g>
 
-          <text x="260" y="210" fontFamily="Plus Jakarta Sans, sans-serif" fontSize="14" fill="#737783" textAnchor="middle">[Interactive Scroll Animation Area]</text>
+
         </svg>
       </div>
     </section>
