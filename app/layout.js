@@ -1,6 +1,5 @@
 import { Plus_Jakarta_Sans } from 'next/font/google';
-import Navbar from '@/components/layout/Navbar';
-import Footer from '@/components/layout/Footer';
+import ClientLayout from '@/components/layout/ClientLayout';
 import './globals.css';
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -25,11 +24,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className={plusJakartaSans.className}>
-        <Navbar />
-        <main id="main-content">
+        <ClientLayout>
           {children}
-        </main>
-        <Footer />
+        </ClientLayout>
       </body>
     </html>
   );

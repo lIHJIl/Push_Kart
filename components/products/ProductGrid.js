@@ -1,6 +1,14 @@
+'use client';
+
 import ProductCard from './ProductCard';
 
-export default function ProductGrid({ products = [], totalCount = 0, categoryName = 'All Products' }) {
+export default function ProductGrid({
+  products = [],
+  totalCount = 0,
+  categoryName = 'All Products',
+  sortBy = 'recommended',
+  onSortChange,
+}) {
   return (
     <div className="product-grid-container" id="product-grid">
       <div className="product-grid-header">
@@ -9,7 +17,12 @@ export default function ProductGrid({ products = [], totalCount = 0, categoryNam
         </p>
         <div className="sort-control">
           <label htmlFor="sort-select">Sort by:</label>
-          <select id="sort-select" className="sort-select">
+          <select
+            id="sort-select"
+            className="sort-select"
+            value={sortBy}
+            onChange={(e) => onSortChange?.(e.target.value)}
+          >
             <option value="recommended">Recommended</option>
             <option value="price-low">Price: Low to High</option>
             <option value="price-high">Price: High to Low</option>

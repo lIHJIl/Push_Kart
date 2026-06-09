@@ -461,9 +461,8 @@ input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  max-width: var(--container-max);
-  margin: 0 auto;
-  padding: 12px var(--margin-desktop);
+  width: 100%;
+  padding: 12px var(--spacing-3);
   gap: var(--spacing-3);
 }
 
@@ -471,6 +470,22 @@ input, select, textarea {
   display: flex;
   align-items: center;
   flex-shrink: 0;
+  height: 52px;
+  gap: var(--spacing-2);
+}
+
+.navbar-logo-text {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar-logo-icon {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
 .navbar-links {
@@ -575,6 +590,29 @@ input, select, textarea {
   display: flex;
   flex-direction: column;
   gap: var(--spacing-2);
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  height: 52px;
+  gap: var(--spacing-2);
+}
+
+.footer-logo-text {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  display: block;
+}
+
+.footer-logo-icon {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  display: block;
 }
 
 .footer-tagline {
@@ -757,16 +795,16 @@ input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--color-surface-soft-blue);
-  border: 0.5px solid var(--color-accent-sky);
   border-radius: var(--radius-container);
   min-height: 400px;
   overflow: hidden;
 }
 
-.hero-animation svg {
-  max-width: 100%;
-  height: auto;
+.hero-animation-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-container);
 }
 
 /* ═══════════════════════════════════════════════════════════════════════
@@ -785,6 +823,11 @@ input, select, textarea {
   gap: 48px;
   animation: marquee 20s linear infinite;
   width: max-content;
+  will-change: transform;
+}
+
+.marquee-strip:hover .marquee-track {
+  animation-play-state: paused;
 }
 
 .marquee-item {
@@ -810,6 +853,54 @@ input, select, textarea {
 @keyframes marquee {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   SCROLL REVEAL SYSTEM
+   GPU-composited entrance animations via IntersectionObserver.
+   Only uses transform + opacity — never triggers layout.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* Base hidden state */
+.sr-wrap {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition:
+    opacity var(--sr-duration, 700ms) cubic-bezier(0.16, 1, 0.3, 1) var(--sr-delay, 0ms),
+    transform var(--sr-duration, 700ms) cubic-bezier(0.16, 1, 0.3, 1) var(--sr-delay, 0ms);
+}
+
+/* Direction variants — initial offset */
+.sr-up    { transform: translate3d(0,  var(--sr-distance, 40px), 0); }
+.sr-down  { transform: translate3d(0, calc(-1 * var(--sr-distance, 40px)), 0); }
+.sr-left  { transform: translate3d( var(--sr-distance, 40px), 0, 0); }
+.sr-right { transform: translate3d(calc(-1 * var(--sr-distance, 40px)), 0, 0); }
+
+/* Revealed state */
+.sr-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Clean up will-change after animation completes */
+.sr-visible.sr-up,
+.sr-visible.sr-down,
+.sr-visible.sr-left,
+.sr-visible.sr-right {
+  will-change: auto;
+  transition:
+    opacity var(--sr-duration, 700ms) cubic-bezier(0.16, 1, 0.3, 1) var(--sr-delay, 0ms),
+    transform var(--sr-duration, 700ms) cubic-bezier(0.16, 1, 0.3, 1) var(--sr-delay, 0ms);
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .sr-wrap {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
 }
 
 /* ═══════════════════════════════════════════════════════════════════════
@@ -1034,6 +1125,22 @@ input, select, textarea {
 .promo-logo {
   opacity: 0.8;
   flex-shrink: 0;
+  position: relative;
+  width: 260px;
+  height: 160px;
+  overflow: hidden;
+}
+
+.promo-logo-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 580px;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 
 /* ═══════════════════════════════════════════════════════════════════════
@@ -2337,6 +2444,22 @@ input, select, textarea {
 .contact-hero-logo {
   opacity: 0.7;
   flex-shrink: 0;
+  position: relative;
+  width: 260px;
+  height: 160px;
+  overflow: hidden;
+}
+
+.contact-hero-logo-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 580px;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 
 /* Contact Layout */
@@ -2678,4 +2801,735 @@ textarea:focus-visible {
   outline: none;
   border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(100, 149, 237, 0.12);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Toast Notification
+   ═══════════════════════════════════════════════════════════════════════ */
+.toast {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: var(--radius-component);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-on-primary);
+  z-index: 1000;
+  animation: toastSlideIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), toastFadeOut 0.3s ease 2.7s forwards;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  max-width: 420px;
+}
+
+.toast-success {
+  background: linear-gradient(135deg, #2e7d32, #388e3c);
+}
+
+.toast-error {
+  background: linear-gradient(135deg, #c62828, #d32f2f);
+}
+
+.toast-info {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-container));
+}
+
+.toast-icon {
+  font-size: 20px;
+}
+
+.toast-message {
+  flex: 1;
+  line-height: 1.4;
+}
+
+@keyframes toastSlideIn {
+  from {
+    transform: translateX(100%) scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes toastFadeOut {
+  to {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Cart Item Removal Animation
+   ═══════════════════════════════════════════════════════════════════════ */
+.cart-item-removing {
+  opacity: 0;
+  transform: translateX(-30px) scale(0.95);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Add to Cart Button Feedback
+   ═══════════════════════════════════════════════════════════════════════ */
+.add-to-cart-btn.added {
+  background-color: var(--color-success) !important;
+  color: var(--color-on-primary) !important;
+  transform: scale(1.15);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.add-to-cart-btn.added .material-symbols-outlined {
+  animation: checkPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn-added {
+  background-color: var(--color-success) !important;
+}
+
+@keyframes checkPop {
+  0% { transform: scale(0); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Wishlist Toggle
+   ═══════════════════════════════════════════════════════════════════════ */
+.wishlist-btn.wishlisted {
+  color: #e53e3e !important;
+  background-color: rgba(229, 62, 62, 0.1) !important;
+}
+
+.wishlist-btn.wishlisted .material-symbols-outlined {
+  font-variation-settings: 'FILL' 1;
+  animation: heartBeat 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.35); }
+  60% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Empty Cart State
+   ═══════════════════════════════════════════════════════════════════════ */
+.cart-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px var(--margin-desktop);
+  min-height: 400px;
+  gap: var(--spacing-2);
+}
+
+.cart-empty svg {
+  margin-bottom: var(--spacing-2);
+  opacity: 0.7;
+}
+
+.cart-empty-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-heading-navy);
+}
+
+.cart-empty-subtitle {
+  font-size: 16px;
+  color: var(--color-on-surface-variant);
+  max-width: 400px;
+  margin-bottom: var(--spacing-2);
+}
+
+.cart-empty-cta {
+  padding: 14px 32px;
+  font-size: 16px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Form Validation States
+   ═══════════════════════════════════════════════════════════════════════ */
+.input-error {
+  border-color: var(--color-error) !important;
+  box-shadow: 0 0 0 3px rgba(186, 26, 26, 0.1) !important;
+}
+
+.field-error {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-error);
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.form-success-toast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  border: 1px solid #66bb6a;
+  border-radius: var(--radius-component);
+  margin-bottom: var(--spacing-3);
+  color: #2e7d32;
+  font-weight: 600;
+  font-size: 14px;
+  animation: fadeInUp 0.4s ease;
+}
+
+.form-success-toast .material-symbols-outlined {
+  font-size: 22px;
+  color: #2e7d32;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: No Results State
+   ═══════════════════════════════════════════════════════════════════════ */
+.no-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  gap: 12px;
+}
+
+.no-results-icon {
+  font-size: 64px;
+  color: var(--color-outline-variant);
+}
+
+.no-results h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-heading-navy);
+}
+
+.no-results p {
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  margin-bottom: 8px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Promo Code States
+   ═══════════════════════════════════════════════════════════════════════ */
+.promo-input-group.promo-error {
+  border-color: var(--color-error);
+}
+
+.promo-input-group.promo-success {
+  border-color: var(--color-success);
+  background-color: #f1f8e9;
+}
+
+.promo-input-group.promo-success .material-symbols-outlined {
+  color: var(--color-success);
+}
+
+.promo-error-text {
+  font-size: 12px;
+  color: var(--color-error);
+  margin-top: -4px;
+  margin-bottom: 8px;
+}
+
+.promo-apply-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Delivery Check States
+   ═══════════════════════════════════════════════════════════════════════ */
+.delivery-error {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-error);
+  margin-top: 8px;
+}
+
+.delivery-error .material-symbols-outlined {
+  font-size: 16px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Filter Rating Stars
+   ═══════════════════════════════════════════════════════════════════════ */
+.rating-stars-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.star-filled-filter {
+  color: var(--color-urgency-amber);
+  font-size: 18px;
+}
+
+.star-empty-filter {
+  color: var(--color-outline-variant);
+  font-size: 18px;
+}
+
+.price-range-current {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Mobile Navigation Menu
+   ═══════════════════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--color-surface-container-lowest);
+    border-bottom: var(--border-thin);
+    flex-direction: column;
+    padding: var(--spacing-2) var(--margin-mobile);
+    gap: 4px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    z-index: 49;
+  }
+
+  .navbar-links-open {
+    display: flex;
+    animation: slideDown 0.25s ease;
+  }
+
+  .navbar-links .navbar-link {
+    width: 100%;
+    padding: 12px var(--spacing-2);
+    border-bottom: none;
+    border-radius: var(--radius-md);
+  }
+
+  .navbar-links .navbar-link:hover,
+  .navbar-links .navbar-link.active {
+    background-color: var(--color-surface-soft-blue);
+  }
+
+  .navbar-hamburger {
+    display: flex !important;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   LEVEL 4: Related Products disabled nav
+   ═══════════════════════════════════════════════════════════════════════ */
+.related-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.related-nav-btn:disabled:hover {
+  background-color: transparent;
+  color: var(--color-on-surface-variant);
+}
+
+/* =======================================================
+   PUSHKART — DELIVERY SCROLL ANIMATION
+   Add this entire block to your  app/globals.css
+   ======================================================= */
+
+/* ── 1. Outer section — gives scroll space ──────────────
+   400vh = 4× the viewport height.
+   The animation plays out as you scroll this "invisible"
+   height. Increase to 500vh if you want a slower pace.    */
+.da-section {
+  position: relative;
+  height: 400vh;
+}
+
+/* ── 2. Sticky frame — the visible viewport ─────────────
+   This is the only visible part. It sticks to the top of
+   the viewport while its parent section scrolls behind it. */
+.da-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  /* Safety: prevent layout shifts caused by the tallness */
+  contain: layout style paint;
+}
+
+/* ── 3. Background layers ───────────────────────────────*/
+.da-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.da-sky {
+  position: absolute;
+  inset: 0 0 28% 0;
+  background: linear-gradient(180deg, #0f4c8a 0%, #1e6edb 35%, #82c8f5 100%);
+  will-change: transform;
+  contain: layout style;
+}
+
+.da-horizon {
+  position: absolute;
+  bottom: 28%;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: linear-gradient(180deg, #b8dfff 0%, #e8d5a0 100%);
+  will-change: transform;
+  contain: layout style;
+}
+
+.da-road {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 28%;                       /* road occupies bottom 28% */
+  background: #3a3a3a;
+  border-top: 4px solid #555;
+  overflow: hidden;
+}
+
+/* Animated dashed centre line — gives the illusion of speed */
+.da-road-dash {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 200%;                       /* 2× wide so we can loop it */
+  height: 5px;
+  background: repeating-linear-gradient(
+    to right,
+    #fff  0px,  #fff  60px,
+    transparent 60px, transparent 120px
+  );
+  animation: da-road-scroll 0.6s linear infinite;
+  transform: translateY(-50%);
+  will-change: transform;
+}
+
+@keyframes da-road-scroll {
+  from { transform: translate3d(0, -50%, 0); }
+  to   { transform: translate3d(-120px, -50%, 0); }
+}
+
+/* ── 4. Seller ──────────────────────────────────────────*/
+.da-seller {
+  position: absolute;
+  left: 5vw;
+  bottom: 25.5%;         /* sits on the road surface, compensating for SVG bottom padding */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  /* opacity animated via JS */
+  will-change: opacity;
+}
+
+/* ── 5. Delivery Boy ────────────────────────────────────
+   NOTE: left:0 is intentional.  The JS drives translateX
+   in viewport-width units (vw), so the bike starts at
+   translateX(-130vw) — completely off-screen left.        */
+.da-bike-wrap {
+  position: absolute;
+  bottom: 4%;            /* sits directly on the road lane (compensating for 10% image padding) */
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  will-change: transform;   /* promotes the element to its own layer */
+  contain: layout style;
+  z-index: 3;
+  background: transparent;
+}
+
+/* Next.js <Image> injects a wrapper <span> — make it transparent */
+.da-bike-wrap span,
+.da-bike-wrap > span {
+  background: transparent !important;
+}
+
+.da-bike-img {
+  display: block;
+  /* Fluid sizing: 200px min, prefers 28vw, 360px max */
+  width:  clamp(180px, 28vw, 360px);
+  height: auto;
+  background: transparent !important;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.30));
+  /* Prevent blurry transform on sub-pixel positions */
+  image-rendering: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+  /* Ensure no box appears around the transparent PNG */
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* ── 6. Speed Lines ─────────────────────────────────────
+   These sit BEHIND the bike (negative left offset).
+   Opacity is controlled by JS (0 outside transit phase).  */
+.da-speed-lines {
+  position: absolute;
+  right: 100%;           /* immediately to the left of the bike */
+  top: 40%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  will-change: opacity;
+  pointer-events: none;
+}
+
+.da-speed-lines span {
+  display: block;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to left, rgba(255, 255, 255, 0.7), transparent);
+  animation: da-line-fly 0.35s linear infinite;
+}
+
+.da-speed-lines span:nth-child(1) { width: 70px; animation-delay: 0.00s; }
+.da-speed-lines span:nth-child(2) { width: 45px; animation-delay: 0.10s; }
+.da-speed-lines span:nth-child(3) { width: 60px; animation-delay: 0.18s; }
+.da-speed-lines span:nth-child(4) { width: 38px; animation-delay: 0.05s; }
+
+@keyframes da-line-fly {
+  from { transform: translate3d(0, 0, 0);     opacity: 1; }
+  to   { transform: translate3d(-40px, 0, 0); opacity: 0; }
+}
+
+/* ── 6b. Floating Particles (transit atmosphere) ────────
+   Tiny dust motes that float during the transit phase.
+   Opacity controlled by JS. Uses pure CSS animation       */
+.da-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  will-change: opacity;
+  z-index: 2;
+}
+
+.da-particle {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  animation: da-float linear infinite;
+  will-change: transform;
+}
+
+.da-particle-1 { width: 4px; height: 4px; top: 25%; left: 15%; animation-duration: 4.0s; animation-delay: 0.0s; }
+.da-particle-2 { width: 3px; height: 3px; top: 40%; left: 30%; animation-duration: 3.5s; animation-delay: 0.5s; }
+.da-particle-3 { width: 5px; height: 5px; top: 18%; left: 50%; animation-duration: 5.0s; animation-delay: 1.0s; }
+.da-particle-4 { width: 3px; height: 3px; top: 55%; left: 65%; animation-duration: 3.8s; animation-delay: 0.3s; }
+.da-particle-5 { width: 4px; height: 4px; top: 30%; left: 80%; animation-duration: 4.5s; animation-delay: 0.8s; }
+.da-particle-6 { width: 2px; height: 2px; top: 45%; left: 25%; animation-duration: 3.2s; animation-delay: 1.2s; }
+.da-particle-7 { width: 3px; height: 3px; top: 20%; left: 70%; animation-duration: 4.2s; animation-delay: 0.6s; }
+.da-particle-8 { width: 4px; height: 4px; top: 50%; left: 45%; animation-duration: 3.6s; animation-delay: 0.2s; }
+
+@keyframes da-float {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  50% {
+    transform: translate3d(-30px, -20px, 0) scale(1.2);
+    opacity: 0.5;
+  }
+  85% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate3d(-60px, -40px, 0) scale(0.6);
+    opacity: 0;
+  }
+}
+
+/* ── 7. Delivery Check ──────────────────────────────────*/
+.da-check {
+  position: absolute;
+  right: 14vw;
+  bottom: calc(28% + clamp(180px, 28vw, 360px) + 10px);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #22c55e;
+  opacity: 0;
+  transform: scale(0);
+  will-change: opacity, transform;
+  text-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* ── 8. Doorstep / House ────────────────────────────────*/
+.da-doorstep {
+  position: absolute;
+  right: 5vw;
+  bottom: 28%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  will-change: opacity;
+}
+
+/* ── 9. Shared figure label ─────────────────────────────*/
+.da-figure-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(0.7rem, 1.5vw, 0.9rem);
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.4);
+  letter-spacing: 0.02em;
+}
+
+/* ── 10. HUD (label + progress bar) ────────────────────*/
+.da-hud {
+  position: absolute;
+  bottom: 6%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(82%, 580px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.da-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(0.95rem, 2.5vw, 1.4rem);
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.35);
+  letter-spacing: -0.01em;
+  transition: color 0.4s ease;
+  text-align: center;
+}
+
+/* Phase-specific tint */
+.da-label[data-phase="delivered"] { color: #86efac; }
+.da-label[data-phase="transit"]   { color: #fde68a; }
+
+/* ── Progress track ─────────────────────────────────────*/
+.da-progress-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.da-progress-fill {
+  height: 100%;
+  width: 0%;                        /* driven by JS */
+  background: linear-gradient(to right, #f97316, #22c55e);
+  border-radius: 99px;
+  /* smooth micro-updates without JS lag */
+  transition: width 0.08s linear;
+  will-change: width;
+}
+
+.da-progress-stops {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(0.6rem, 1.3vw, 0.78rem);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* =====================================================
+   RESPONSIVE ADJUSTMENTS
+   ===================================================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .da-section {
+    height: 480vh;   /* slower scroll = more comfortable on mobile */
+  }
+
+  .da-seller svg,
+  .da-doorstep svg {
+    transform: scale(0.75);
+    transform-origin: bottom center;
+  }
+
+  .da-hud {
+    width: 90%;
+    bottom: 4%;
+  }
+
+  .da-progress-stops {
+    display: none;   /* too cramped on small screens */
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .da-section {
+    height: 550vh;
+  }
+
+  .da-seller,
+  .da-doorstep {
+    /* Tuck them in tighter on small screens */
+    left: 2vw;
+    right: 2vw;
+  }
+
+  .da-label {
+    font-size: 0.9rem;
+  }
+}
+
+/* ── Reduced-motion: respect user preference ────────── */
+@media (prefers-reduced-motion: reduce) {
+  .da-road-dash        { animation: none; }
+  .da-speed-lines span { animation: none; }
+  .da-particle         { animation: none; }
+  .da-particles        { display: none; }
+
+  .da-sky,
+  .da-horizon {
+    transform: none !important;
+    will-change: auto;
+  }
 }

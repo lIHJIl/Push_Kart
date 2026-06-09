@@ -1,3 +1,7 @@
+'use client';
+
+import ScrollReveal from '@/app/components/ScrollReveal';
+
 const trustItems = [
   {
     icon: 'local_shipping',
@@ -21,11 +25,13 @@ export default function TrustStrip() {
     <section className="trust-strip" id="trust-section">
       <div className="trust-items">
         {trustItems.map((item, index) => (
-          <article key={index} className="trust-item-card">
-            <span className="material-symbols-outlined trust-icon">{item.icon}</span>
-            <h3 className="trust-title">{item.title}</h3>
-            <p className="trust-description">{item.description}</p>
-          </article>
+          <ScrollReveal key={index} direction="up" delay={index * 120} distance={30}>
+            <article className="trust-item-card">
+              <span className="material-symbols-outlined trust-icon">{item.icon}</span>
+              <h3 className="trust-title">{item.title}</h3>
+              <p className="trust-description">{item.description}</p>
+            </article>
+          </ScrollReveal>
         ))}
       </div>
     </section>

@@ -1,43 +1,43 @@
+'use client';
+
 import Link from 'next/link';
 import CartItem from '@/components/cart/CartItem';
 import OrderSummary from '@/components/cart/OrderSummary';
-import products from '@/data/products.json';
-
-export const metadata = {
-  title: 'Your Cart — PushKart',
-  description: 'Review your shopping cart items and proceed to checkout.',
-};
-
-// Sample cart data for Level 1 (static demonstration)
-const sampleCartItems = [
-  {
-    ...products.find((p) => p.id === 'aeroknit-running-shoes'),
-    quantity: 1,
-    variant: 'Size: 10 | Color: Crimson Red',
-  },
-  {
-    ...products.find((p) => p.id === 'sonicpulse-headphones'),
-    quantity: 2,
-    variant: 'Color: Matte Black',
-  },
-  {
-    ...products.find((p) => p.id === 'chronos-series5-smartwatch'),
-    quantity: 1,
-    variant: 'Band: Glacier White',
-  },
-].filter(Boolean);
+import { useCart } from '@/context/CartContext';
 
 export default function CartPage() {
-  const subtotal = sampleCartItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
-  const discount = 50.0;
-  const delivery = subtotal < 100 ? 12.5 : 12.5;
-  const total = subtotal - discount + delivery;
+  const { cartItems, subtotal, discount, delivery, total, cartCount } = useCart();
+
+  if (cartItems.length === 0) {
+    return (
+      <div className="cart-page">
+        <div className="cart-empty" id="cart-empty">
+          <svg width="200" height="160" viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g transform="translate(50, 20)">
+              <circle cx="15" cy="110" r="10" fill="none" stroke="#c2c6d3" strokeWidth="3"/>
+              <circle cx="55" cy="110" r="10" fill="none" stroke="#c2c6d3" strokeWidth="3"/>
+              <path d="M15 110 L30 80 L70 80 L70 110" fill="none" stroke="#6495ED" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/>
+              <rect x="26" y="55" width="26" height="28" rx="4" fill="#F4F7FF" stroke="#c2c6d3" strokeWidth="2"/>
+              <text x="39" y="74" fontFamily="Plus Jakarta Sans, sans-serif" fontWeight="800" fontSize="12" fill="#c2c6d3" textAnchor="middle">?</text>
+              <path d="M50 30 Q60 10 70 30" fill="none" stroke="#ED9564" strokeWidth="2" strokeLinecap="round" strokeDasharray="4,4"/>
+            </g>
+          </svg>
+          <h2 className="cart-empty-title">Your cart is empty</h2>
+          <p className="cart-empty-subtitle">Looks like you haven&apos;t added anything yet. Start exploring!</p>
+          <Link href="/products" className="btn btn-urgency cart-empty-cta">
+            <span className="material-symbols-outlined">shopping_bag</span>
+            Start Shopping
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="cart-page">
       <div className="cart-header">
         <h1 className="cart-title">
-          Your Cart <span className="cart-count">({sampleCartItems.length} items)</span>
+          Your Cart <span className="cart-count">({cartCount} items)</span>
         </h1>
         <Link href="/products" className="continue-shopping">
           <span className="material-symbols-outlined">arrow_back</span>
@@ -47,8 +47,11 @@ export default function CartPage() {
 
       <div className="cart-layout">
         <div className="cart-items">
-          {sampleCartItems.map((item) => (
-            <CartItem key={item.id} item={item} />
+          {cartItems.map((item) => (
+            <CartItem
+              key={`${item.product.id}-${item.selectedColor}`}
+              item={item}
+            />
           ))}
         </div>
 
@@ -57,7 +60,7 @@ export default function CartPage() {
           discount={discount}
           delivery={delivery}
           total={total}
-          itemCount={sampleCartItems.reduce((sum, item) => sum + item.quantity, 0)}
+          itemCount={cartCount}
         />
       </div>
     </div>

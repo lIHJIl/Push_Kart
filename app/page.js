@@ -4,11 +4,15 @@ import CategoryGrid from '@/components/home/CategoryGrid';
 import TrendingSection from '@/components/home/TrendingSection';
 import TrustStrip from '@/components/home/TrustStrip';
 import PromoSection from '@/components/home/PromoSection';
+import DeliveryAnimation from './components/DeliveryAnimation';
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
+
+      <DeliveryAnimation />
+
       <MarqueeStrip />
       <CategoryGrid />
       <TrendingSection />

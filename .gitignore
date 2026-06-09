@@ -1,5 +1,6 @@
-# References (Ignore design / mockup references folder)
-/References/
+# References (Ignore design / mockup references folder except project documentation)
+/References/*
+!/References/stitch_pushkart_e_commerce_experience/
 /references/
 
 # Dependencies

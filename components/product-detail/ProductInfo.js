@@ -1,16 +1,32 @@
 'use client';
 
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import RatingStars from '@/components/ui/RatingStars';
 import QuantityControl from '@/components/ui/QuantityControl';
+import { useCart } from '@/context/CartContext';
 
 export default function ProductInfo({ product }) {
+  const router = useRouter();
+  const { addToCart } = useCart();
   const [selectedColor, setSelectedColor] = useState(
     product.colors?.[0]?.name || null
   );
   const [quantity, setQuantity] = useState(1);
+  const [justAdded, setJustAdded] = useState(false);
 
   const hasDiscount = product.originalPrice && product.discount > 0;
+
+  const handleAddToCart = () => {
+    addToCart(product, quantity, selectedColor);
+    setJustAdded(true);
+    setTimeout(() => setJustAdded(false), 1500);
+  };
+
+  const handleBuyNow = () => {
+    addToCart(product, quantity, selectedColor);
+    router.push('/cart');
+  };
 
   return (
     <div className="product-info" id="product-info">
@@ -60,14 +76,20 @@ export default function ProductInfo({ product }) {
       <div className="product-actions">
         <QuantityControl
           quantity={quantity}
-          onIncrement={() => setQuantity((q) => q + 1)}
+          onIncrement={() => setQuantity((q) => Math.min(99, q + 1))}
           onDecrement={() => setQuantity((q) => Math.max(1, q - 1))}
         />
-        <button type="button" className="btn btn-primary add-to-cart">
-          <span className="material-symbols-outlined">shopping_cart</span>
-          Add to Cart
+        <button
+          type="button"
+          className={`btn btn-primary add-to-cart ${justAdded ? 'btn-added' : ''}`}
+          onClick={handleAddToCart}
+        >
+          <span className="material-symbols-outlined">
+            {justAdded ? 'check' : 'shopping_cart'}
+          </span>
+          {justAdded ? 'Added!' : 'Add to Cart'}
         </button>
-        <button type="button" className="btn btn-urgency buy-now">
+        <button type="button" className="btn btn-urgency buy-now" onClick={handleBuyNow}>
           Buy Now
         </button>
       </div>

@@ -1,4 +1,6 @@
-export default function Pagination({ currentPage = 1, totalPages = 1 }) {
+'use client';
+
+export default function Pagination({ currentPage = 1, totalPages = 1, onPageChange }) {
   const pages = [];
 
   // Build page numbers with ellipsis
@@ -10,6 +12,14 @@ export default function Pagination({ currentPage = 1, totalPages = 1 }) {
     }
   }
 
+  const handlePageChange = (page) => {
+    if (page >= 1 && page <= totalPages) {
+      onPageChange?.(page);
+      // Scroll to top of product grid
+      document.getElementById('product-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <nav aria-label="Pagination" className="pagination" id="pagination">
       <button
@@ -17,6 +27,7 @@ export default function Pagination({ currentPage = 1, totalPages = 1 }) {
         className="pagination-btn pagination-prev"
         disabled={currentPage <= 1}
         aria-label="Previous page"
+        onClick={() => handlePageChange(currentPage - 1)}
       >
         <span className="material-symbols-outlined">chevron_left</span>
       </button>
@@ -30,6 +41,7 @@ export default function Pagination({ currentPage = 1, totalPages = 1 }) {
             type="button"
             className={`pagination-btn pagination-page ${page === currentPage ? 'active' : ''}`}
             aria-current={page === currentPage ? 'page' : undefined}
+            onClick={() => handlePageChange(page)}
           >
             {page}
           </button>
@@ -41,6 +53,7 @@ export default function Pagination({ currentPage = 1, totalPages = 1 }) {
         className="pagination-btn pagination-next"
         disabled={currentPage >= totalPages}
         aria-label="Next page"
+        onClick={() => handlePageChange(currentPage + 1)}
       >
         <span className="material-symbols-outlined">chevron_right</span>
       </button>
