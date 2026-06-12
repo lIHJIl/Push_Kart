@@ -1,8 +1,10 @@
 'use client';
 
 import { useState, useRef } from 'react';
+import { useCart } from '@/context/CartContext';
 
 export default function ContactForm() {
+  const { showToast } = useCart();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -60,6 +62,7 @@ export default function ContactForm() {
 
     if (Object.keys(newErrors).length > 0) {
       setErrors(newErrors);
+      showToast('Please fix the errors below.', 'error');
       // Focus first invalid field
       const firstErrorField = Object.keys(newErrors)[0];
       const el = formRef.current?.querySelector(`[name="${firstErrorField}"]`);
@@ -71,6 +74,7 @@ export default function ContactForm() {
     setErrors({});
     setSubmitted(true);
     setFormData({ name: '', email: '', subject: '', message: '' });
+    showToast('✅ Message sent! We\'ll be in touch soon.', 'success');
     setTimeout(() => setSubmitted(false), 5000);
   };
 

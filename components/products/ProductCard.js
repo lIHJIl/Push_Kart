@@ -61,10 +61,10 @@ export default function ProductCard({ product }) {
 
           <div className="product-card-price-row">
             <div className="product-card-prices">
-              <span className="product-card-price">${product.price.toFixed(2)}</span>
+              <span className="product-card-price">₹{product.price.toFixed(2)}</span>
               {hasDiscount && (
                 <span className="product-card-original-price">
-                  ${product.originalPrice.toFixed(2)}
+                  ₹{product.originalPrice.toFixed(2)}
                 </span>
               )}
             </div>

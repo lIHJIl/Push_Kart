@@ -8,10 +8,20 @@ export default function ProductGrid({
   categoryName = 'All Products',
   sortBy = 'recommended',
   onSortChange,
+  onFilterToggle,
 }) {
   return (
     <div className="product-grid-container" id="product-grid">
       <div className="product-grid-header">
+        <button
+          type="button"
+          className="btn btn-ghost mobile-filter-toggle"
+          aria-label="Toggle Filters"
+          onClick={onFilterToggle}
+        >
+          <span className="material-symbols-outlined">tune</span>
+          Filter
+        </button>
         <p className="results-count">
           <strong>{totalCount}</strong> products found in <span className="category-highlight">{categoryName}</span>
         </p>

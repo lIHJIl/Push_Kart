@@ -3,6 +3,13 @@
 !/References/stitch_pushkart_e_commerce_experience/
 /references/
 
+# Ignore heavy media files from being tracked
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
 # Dependencies
 /node_modules
 /.pnp

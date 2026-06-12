@@ -4,19 +4,32 @@
     "name": "Aura Pods Pro – Noise Cancelling True Wireless Earbuds",
     "category": "Electronics",
     "subcategory": "Wireless Earbuds",
-    "price": 129.99,
-    "originalPrice": 179.99,
+    "price": 10399,
+    "originalPrice": 14399,
     "discount": 28,
     "rating": 4.5,
     "reviewCount": 128,
     "badge": "NEW",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Midnight Blue", "hex": "#1A237E" },
-      { "name": "Pearl White", "hex": "#FAFAFA" },
-      { "name": "Charcoal Black", "hex": "#212121" }
+      {
+        "name": "Midnight Blue",
+        "hex": "#1A237E"
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#FAFAFA"
+      },
+      {
+        "name": "Charcoal Black",
+        "hex": "#212121"
+      }
     ],
     "description": "Experience pure audio bliss with the Aura Pods Pro. Featuring advanced active noise cancellation, a comfortable ergonomic fit, and up to 30 hours of total battery life. Perfect for commutes, workouts, and focusing in busy environments.",
     "specs": {
@@ -32,18 +45,28 @@
     "name": "SonicFlow Over-Ear ANC Headphones",
     "category": "Electronics",
     "subcategory": "Headphones",
-    "price": 149.99,
-    "originalPrice": 199.99,
+    "price": 11999,
+    "originalPrice": 15999,
     "discount": 25,
     "rating": 4.9,
     "reviewCount": 342,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Matte Black", "hex": "#212121" },
-      { "name": "Silver", "hex": "#C0C0C0" }
+      {
+        "name": "Matte Black",
+        "hex": "#212121"
+      },
+      {
+        "name": "Silver",
+        "hex": "#C0C0C0"
+      }
     ],
     "description": "Premium over-ear headphones with adaptive noise cancellation and 40-hour battery life. Rich bass and crystal-clear highs deliver studio-quality sound.",
     "specs": {
@@ -59,7 +82,7 @@
     "name": "Aura Smartwatch Pro with Health Tracking",
     "category": "Electronics",
     "subcategory": "Wearables",
-    "price": 129.99,
+    "price": 10399,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -67,11 +90,24 @@
     "badge": "NEW",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Space Gray", "hex": "#4A4A4A" },
-      { "name": "Rose Gold", "hex": "#B76E79" },
-      { "name": "Silver", "hex": "#C0C0C0" }
+      {
+        "name": "Space Gray",
+        "hex": "#4A4A4A"
+      },
+      {
+        "name": "Rose Gold",
+        "hex": "#B76E79"
+      },
+      {
+        "name": "Silver",
+        "hex": "#C0C0C0"
+      }
     ],
     "description": "Track your fitness, monitor your heart rate, and stay connected with the Aura Smartwatch Pro. Features a vibrant AMOLED display and 5-day battery life.",
     "specs": {
@@ -87,7 +123,7 @@
     "name": "Velocity Smartwatch V2",
     "category": "Electronics",
     "subcategory": "Wearables",
-    "price": 199.00,
+    "price": 15920,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -95,10 +131,19 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Obsidian", "hex": "#1C1C1C" },
-      { "name": "Glacier White", "hex": "#F0F0F0" }
+      {
+        "name": "Obsidian",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Glacier White",
+        "hex": "#F0F0F0"
+      }
     ],
     "description": "The Velocity V2 combines sleek design with powerful fitness tracking. GPS, heart rate monitoring, and swim-proof construction for the active lifestyle.",
     "specs": {
@@ -113,7 +158,7 @@
     "name": "Studio Series Headphones",
     "category": "Electronics",
     "subcategory": "Headphones",
-    "price": 249.00,
+    "price": 19920,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.9,
@@ -121,10 +166,19 @@
     "badge": "NEW",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Midnight", "hex": "#191970" },
-      { "name": "Cloud White", "hex": "#F5F5F5" }
+      {
+        "name": "Midnight",
+        "hex": "#191970"
+      },
+      {
+        "name": "Cloud White",
+        "hex": "#F5F5F5"
+      }
     ],
     "description": "Professional-grade studio headphones with Hi-Res Audio certification. Detachable cable, foldable design, and luxurious memory foam padding.",
     "specs": {
@@ -139,7 +193,7 @@
     "name": "BoomBox Portable Bluetooth Speaker",
     "category": "Electronics",
     "subcategory": "Speakers",
-    "price": 89.99,
+    "price": 7199,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -147,11 +201,23 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Black", "hex": "#1C1C1C" },
-      { "name": "Navy Blue", "hex": "#1E2A4A" },
-      { "name": "Olive", "hex": "#556B2F" }
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Navy Blue",
+        "hex": "#1E2A4A"
+      },
+      {
+        "name": "Olive",
+        "hex": "#556B2F"
+      }
     ],
     "description": "Take the party anywhere with 20W of powerful 360° sound. IPX7 waterproof rating and 12-hour battery life make it your perfect outdoor companion.",
     "specs": {
@@ -167,7 +233,7 @@
     "name": "FastCharge Wireless Charging Pad",
     "category": "Electronics",
     "subcategory": "Accessories",
-    "price": 39.99,
+    "price": 3199,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.2,
@@ -175,10 +241,18 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Black", "hex": "#1C1C1C" },
-      { "name": "White", "hex": "#FFFFFF" }
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
     ],
     "description": "15W fast wireless charging for all Qi-enabled devices. Slim, non-slip design with LED indicator and foreign object detection.",
     "specs": {
@@ -193,18 +267,27 @@
     "name": "UltraSlim Aluminum Laptop Stand",
     "category": "Electronics",
     "subcategory": "Accessories",
-    "price": 49.99,
-    "originalPrice": 69.99,
+    "price": 3999,
+    "originalPrice": 5599,
     "discount": 29,
     "rating": 4.7,
     "reviewCount": 198,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Space Gray", "hex": "#4A4A4A" },
-      { "name": "Silver", "hex": "#C0C0C0" }
+      {
+        "name": "Space Gray",
+        "hex": "#4A4A4A"
+      },
+      {
+        "name": "Silver",
+        "hex": "#C0C0C0"
+      }
     ],
     "description": "Ergonomic aluminum laptop stand that elevates your screen to eye level. Foldable, portable, and compatible with laptops up to 17 inches.",
     "specs": {
@@ -219,7 +302,7 @@
     "name": "Chronos Series 5 Smartwatch",
     "category": "Electronics",
     "subcategory": "Wearables",
-    "price": 149.00,
+    "price": 11920,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.4,
@@ -227,10 +310,19 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Glacier White", "hex": "#F0F0F0" },
-      { "name": "Midnight", "hex": "#191970" }
+      {
+        "name": "Glacier White",
+        "hex": "#F0F0F0"
+      },
+      {
+        "name": "Midnight",
+        "hex": "#191970"
+      }
     ],
     "description": "Elegant smartwatch with always-on display, ECG monitoring, and fall detection. Ceramic back for comfortable all-day wear.",
     "specs": {
@@ -245,18 +337,27 @@
     "name": "SonicPulse Noise Cancelling Headphones",
     "category": "Electronics",
     "subcategory": "Headphones",
-    "price": 99.99,
-    "originalPrice": 124.99,
+    "price": 7999,
+    "originalPrice": 9999,
     "discount": 20,
     "rating": 4.3,
     "reviewCount": 445,
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Matte Black", "hex": "#212121" },
-      { "name": "Forest Green", "hex": "#2D4A3E" }
+      {
+        "name": "Matte Black",
+        "hex": "#212121"
+      },
+      {
+        "name": "Forest Green",
+        "hex": "#2D4A3E"
+      }
     ],
     "description": "Immersive noise cancelling headphones with 35-hour battery life. Comfortable over-ear design with protein leather cushions.",
     "specs": {
@@ -271,7 +372,7 @@
     "name": "Rustic Organic Tomato Basil Pasta Sauce, 24oz",
     "category": "Grocery",
     "subcategory": "Pantry",
-    "price": 6.99,
+    "price": 559,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -279,7 +380,9 @@
     "badge": "NEW",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Slow-simmered organic tomatoes with fresh basil, garlic, and a hint of olive oil. No added sugar, no preservatives. Just real ingredients for real Italian flavor.",
     "specs": {
@@ -294,7 +397,7 @@
     "name": "Cold Pressed Extra Virgin Olive Oil, 500ml",
     "category": "Grocery",
     "subcategory": "Oils & Vinegars",
-    "price": 14.50,
+    "price": 1160,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.9,
@@ -302,7 +405,9 @@
     "badge": "LOW STOCK",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "First cold-pressed extra virgin olive oil from Mediterranean groves. Rich, fruity flavor perfect for drizzling, dipping, and cooking.",
     "specs": {
@@ -317,15 +422,17 @@
     "name": "Organic White Quinoa, Gluten-Free, 16oz",
     "category": "Grocery",
     "subcategory": "Grains",
-    "price": 6.49,
-    "originalPrice": 8.99,
+    "price": 519,
+    "originalPrice": 719,
     "discount": 28,
     "rating": 4.5,
     "reviewCount": 134,
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Premium organic white quinoa, pre-rinsed and ready to cook. High in protein and fiber. A versatile superfood for any meal.",
     "specs": {
@@ -340,15 +447,17 @@
     "name": "Pure Raw Wildflower Honey, Unfiltered, 12oz",
     "category": "Grocery",
     "subcategory": "Baking & Sweeteners",
-    "price": 9.95,
+    "price": 796,
     "originalPrice": null,
     "discount": 0,
-    "rating": 5.0,
+    "rating": 5,
     "reviewCount": 203,
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Raw, unfiltered wildflower honey harvested from small apiaries. Rich in natural enzymes and antioxidants. Perfect for tea, toast, and baking.",
     "specs": {
@@ -363,15 +472,17 @@
     "name": "Ceremonial Grade Organic Matcha Powder, 3oz",
     "category": "Grocery",
     "subcategory": "Beverages",
-    "price": 24.99,
-    "originalPrice": 29.99,
+    "price": 1999,
+    "originalPrice": 2399,
     "discount": 17,
     "rating": 4.7,
     "reviewCount": 156,
     "badge": "POPULAR",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Stone-ground ceremonial grade matcha from Uji, Japan. Vibrant green, smooth umami flavor. Perfect for traditional tea or lattes.",
     "specs": {
@@ -386,7 +497,7 @@
     "name": "Premium Roasted Mixed Nuts Trail Mix, 24oz",
     "category": "Grocery",
     "subcategory": "Snacks",
-    "price": 15.99,
+    "price": 1279,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.4,
@@ -394,7 +505,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "A delicious blend of roasted almonds, cashews, pecans, walnuts, and dried cranberries. Lightly salted for the perfect snack.",
     "specs": {
@@ -409,7 +522,7 @@
     "name": "Himalayan Pink Salt, Fine Ground, 16oz",
     "category": "Grocery",
     "subcategory": "Pantry",
-    "price": 5.49,
+    "price": 439,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -417,7 +530,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Pure Himalayan pink salt, hand-mined and minimally processed. Rich in trace minerals for a more complex flavor than table salt.",
     "specs": {
@@ -432,7 +547,7 @@
     "name": "Artisan Ceramic Mug Set (Set of 2)",
     "category": "Home & Kitchen",
     "subcategory": "Drinkware",
-    "price": 24.99,
+    "price": 1999,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -440,11 +555,23 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Speckled White", "hex": "#F5F0E8" },
-      { "name": "Sage Green", "hex": "#9CAF88" },
-      { "name": "Ocean Blue", "hex": "#4682B4" }
+      {
+        "name": "Speckled White",
+        "hex": "#F5F0E8"
+      },
+      {
+        "name": "Sage Green",
+        "hex": "#9CAF88"
+      },
+      {
+        "name": "Ocean Blue",
+        "hex": "#4682B4"
+      }
     ],
     "description": "Hand-thrown ceramic mugs with a comfortable handle and matte finish. Microwave and dishwasher safe. Each set includes two mugs.",
     "specs": {
@@ -459,7 +586,7 @@
     "name": "Lumina Modern Desk Lamp",
     "category": "Home & Kitchen",
     "subcategory": "Lighting",
-    "price": 59.99,
+    "price": 4799,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.7,
@@ -467,10 +594,19 @@
     "badge": "POPULAR",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Matte White", "hex": "#F5F5F5" },
-      { "name": "Matte Black", "hex": "#2C2C2C" }
+      {
+        "name": "Matte White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Matte Black",
+        "hex": "#2C2C2C"
+      }
     ],
     "description": "Sleek minimalist desk lamp with adjustable brightness and color temperature. USB charging port built into the base. Touch-sensitive controls.",
     "specs": {
@@ -486,15 +622,17 @@
     "name": "Premium Bamboo Cutting Board with Juice Groove",
     "category": "Home & Kitchen",
     "subcategory": "Kitchen Tools",
-    "price": 29.99,
-    "originalPrice": 39.99,
+    "price": 2399,
+    "originalPrice": 3199,
     "discount": 25,
     "rating": 4.8,
     "reviewCount": 312,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Large organic bamboo cutting board with deep juice grooves and easy-grip handles. Naturally antimicrobial and knife-friendly.",
     "specs": {
@@ -509,7 +647,7 @@
     "name": "Minimalist Silent Wall Clock, 12\"",
     "category": "Home & Kitchen",
     "subcategory": "Decor",
-    "price": 34.99,
+    "price": 2799,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.5,
@@ -517,10 +655,18 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "White", "hex": "#FFFFFF" },
-      { "name": "Black", "hex": "#1C1C1C" }
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      }
     ],
     "description": "Modern minimalist wall clock with a silent sweep movement. Clean design complements any room. Requires 1 AA battery (not included).",
     "specs": {
@@ -535,19 +681,30 @@
     "name": "Ultra-Soft Cozy Throw Blanket, 50x60\"",
     "category": "Home & Kitchen",
     "subcategory": "Bedding",
-    "price": 39.99,
-    "originalPrice": 54.99,
+    "price": 3199,
+    "originalPrice": 4399,
     "discount": 27,
     "rating": 4.9,
     "reviewCount": 456,
     "badge": "POPULAR",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Ivory", "hex": "#FFFFF0" },
-      { "name": "Charcoal", "hex": "#36454F" },
-      { "name": "Dusty Rose", "hex": "#DCAE96" }
+      {
+        "name": "Ivory",
+        "hex": "#FFFFF0"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#36454F"
+      },
+      {
+        "name": "Dusty Rose",
+        "hex": "#DCAE96"
+      }
     ],
     "description": "Incredibly soft microfiber throw blanket. Lightweight yet warm, perfect for the couch or bedroom. Machine washable and fade-resistant.",
     "specs": {
@@ -562,7 +719,7 @@
     "name": "Insulated Stainless Steel Water Bottle, 24oz",
     "category": "Home & Kitchen",
     "subcategory": "Drinkware",
-    "price": 27.99,
+    "price": 2239,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -570,11 +727,22 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Matte Black", "hex": "#2C2C2C" },
-      { "name": "Ocean Blue", "hex": "#4682B4" },
-      { "name": "Sage", "hex": "#9CAF88" }
+      {
+        "name": "Matte Black",
+        "hex": "#2C2C2C"
+      },
+      {
+        "name": "Ocean Blue",
+        "hex": "#4682B4"
+      },
+      {
+        "name": "Sage",
+        "hex": "#9CAF88"
+      }
     ],
     "description": "Double-wall vacuum insulated water bottle. Keeps drinks cold for 24 hours or hot for 12 hours. BPA-free, leak-proof lid.",
     "specs": {
@@ -589,7 +757,7 @@
     "name": "AeroKnit Velocity Running Shoes",
     "category": "Clothing",
     "subcategory": "Footwear",
-    "price": 129.99,
+    "price": 10399,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.7,
@@ -597,11 +765,24 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Crimson Red", "hex": "#DC143C" },
-      { "name": "Navy", "hex": "#1E2A4A" },
-      { "name": "Storm Gray", "hex": "#708090" }
+      {
+        "name": "Crimson Red",
+        "hex": "#DC143C"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1E2A4A"
+      },
+      {
+        "name": "Storm Gray",
+        "hex": "#708090"
+      }
     ],
     "description": "Lightweight breathable running shoes with responsive cushioning. Engineered knit upper adapts to your foot shape for a custom fit.",
     "specs": {
@@ -616,7 +797,7 @@
     "name": "Classic Premium Cotton T-Shirt",
     "category": "Clothing",
     "subcategory": "Tops",
-    "price": 24.99,
+    "price": 1999,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.5,
@@ -624,12 +805,26 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "White", "hex": "#FFFFFF" },
-      { "name": "Black", "hex": "#1C1C1C" },
-      { "name": "Navy", "hex": "#1E2A4A" },
-      { "name": "Heather Gray", "hex": "#B0B0B0" }
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1E2A4A"
+      },
+      {
+        "name": "Heather Gray",
+        "hex": "#B0B0B0"
+      }
     ],
     "description": "Everyday essential crafted from 100% ring-spun combed cotton. Pre-shrunk, soft hand feel, and a modern relaxed fit.",
     "specs": {
@@ -644,19 +839,30 @@
     "name": "FlexFit Performance Joggers",
     "category": "Clothing",
     "subcategory": "Bottoms",
-    "price": 54.99,
-    "originalPrice": 69.99,
+    "price": 4399,
+    "originalPrice": 5599,
     "discount": 21,
     "rating": 4.6,
     "reviewCount": 234,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Black", "hex": "#1C1C1C" },
-      { "name": "Charcoal", "hex": "#36454F" },
-      { "name": "Navy", "hex": "#1E2A4A" }
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#36454F"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1E2A4A"
+      }
     ],
     "description": "Versatile joggers with 4-way stretch fabric. Zippered pockets, tapered leg, and moisture-wicking technology for all-day comfort.",
     "specs": {
@@ -671,7 +877,7 @@
     "name": "Urban Lightweight Windbreaker Jacket",
     "category": "Clothing",
     "subcategory": "Outerwear",
-    "price": 79.99,
+    "price": 6399,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.4,
@@ -679,11 +885,22 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Black", "hex": "#1C1C1C" },
-      { "name": "Olive", "hex": "#556B2F" },
-      { "name": "Navy", "hex": "#1E2A4A" }
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Olive",
+        "hex": "#556B2F"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1E2A4A"
+      }
     ],
     "description": "Lightweight, packable windbreaker with water-resistant coating. Adjustable hood, front zip pockets, and reflective details for visibility.",
     "specs": {
@@ -698,7 +915,7 @@
     "name": "Merino Wool Cuffed Beanie",
     "category": "Clothing",
     "subcategory": "Accessories",
-    "price": 22.99,
+    "price": 1839,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -706,11 +923,22 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Charcoal", "hex": "#36454F" },
-      { "name": "Burgundy", "hex": "#800020" },
-      { "name": "Forest", "hex": "#228B22" }
+      {
+        "name": "Charcoal",
+        "hex": "#36454F"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#800020"
+      },
+      {
+        "name": "Forest",
+        "hex": "#228B22"
+      }
     ],
     "description": "Premium merino wool beanie that's soft, breathable, and naturally odor-resistant. Classic cuffed design fits all head sizes.",
     "specs": {
@@ -725,7 +953,7 @@
     "name": "Heritage Canvas Low-Top Sneakers",
     "category": "Clothing",
     "subcategory": "Footwear",
-    "price": 44.99,
+    "price": 3599,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.3,
@@ -733,11 +961,22 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "White", "hex": "#FFFFFF" },
-      { "name": "Black", "hex": "#1C1C1C" },
-      { "name": "Red", "hex": "#DC143C" }
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      },
+      {
+        "name": "Red",
+        "hex": "#DC143C"
+      }
     ],
     "description": "Classic canvas low-top sneakers with a vulcanized rubber sole. Timeless style that goes with everything. Cushioned insole for comfort.",
     "specs": {
@@ -752,15 +991,17 @@
     "name": "Brightening Vitamin C Serum, 30ml",
     "category": "Beauty",
     "subcategory": "Skincare",
-    "price": 28.99,
-    "originalPrice": 34.99,
+    "price": 2319,
+    "originalPrice": 2799,
     "discount": 17,
     "rating": 4.7,
     "reviewCount": 523,
     "badge": "POPULAR",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Potent 20% Vitamin C serum with Hyaluronic Acid and Vitamin E. Brightens skin, fades dark spots, and boosts collagen production.",
     "specs": {
@@ -775,7 +1016,7 @@
     "name": "Deep Hydration Face Cream, 50ml",
     "category": "Beauty",
     "subcategory": "Skincare",
-    "price": 32.99,
+    "price": 2639,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.5,
@@ -783,7 +1024,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Rich yet lightweight face cream with ceramides and squalane. 72-hour hydration, strengthens skin barrier, and reduces fine lines.",
     "specs": {
@@ -798,7 +1041,7 @@
     "name": "Rose Petal Tinted Lip Balm Duo",
     "category": "Beauty",
     "subcategory": "Lips",
-    "price": 12.99,
+    "price": 1039,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -806,10 +1049,18 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Rose Pink", "hex": "#FF007F" },
-      { "name": "Berry", "hex": "#8E4585" }
+      {
+        "name": "Rose Pink",
+        "hex": "#FF007F"
+      },
+      {
+        "name": "Berry",
+        "hex": "#8E4585"
+      }
     ],
     "description": "Hydrating tinted lip balm duo infused with real rose petal extract. Buildable color with a dewy finish. Set of 2 shades.",
     "specs": {
@@ -824,15 +1075,17 @@
     "name": "Eco Bamboo Makeup Brush Set (12 Pieces)",
     "category": "Beauty",
     "subcategory": "Tools",
-    "price": 19.99,
-    "originalPrice": 29.99,
+    "price": 1599,
+    "originalPrice": 2399,
     "discount": 33,
     "rating": 4.4,
     "reviewCount": 189,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Professional 12-piece makeup brush set with sustainable bamboo handles. Ultra-soft synthetic bristles for flawless application. Includes travel pouch.",
     "specs": {
@@ -847,7 +1100,7 @@
     "name": "Lavender & Chamomile Bath Bomb Set (6 Pack)",
     "category": "Beauty",
     "subcategory": "Bath & Body",
-    "price": 16.99,
+    "price": 1359,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -855,7 +1108,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Relaxing bath bombs made with essential oils, shea butter, and coconut oil. Fizzes beautifully and leaves skin feeling silky smooth.",
     "specs": {
@@ -870,15 +1125,18 @@
     "name": "Creative Building Blocks Mega Set (500 Pieces)",
     "category": "Toys & Games",
     "subcategory": "Building",
-    "price": 39.99,
-    "originalPrice": 49.99,
+    "price": 3199,
+    "originalPrice": 3999,
     "discount": 20,
     "rating": 4.9,
     "reviewCount": 567,
     "badge": "POPULAR",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "500-piece building block set compatible with all major brands. Includes wheels, windows, doors, and a baseplate. Ages 4+.",
     "specs": {
@@ -893,7 +1151,7 @@
     "name": "Kingdoms & Conquests Strategy Board Game",
     "category": "Toys & Games",
     "subcategory": "Board Games",
-    "price": 34.99,
+    "price": 2799,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.7,
@@ -901,7 +1159,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Epic strategy board game for 2-6 players. Build your kingdom, forge alliances, and conquer territories. Average play time: 60-90 minutes.",
     "specs": {
@@ -916,18 +1176,27 @@
     "name": "TurboTrax RC Monster Truck 1:16 Scale",
     "category": "Toys & Games",
     "subcategory": "Remote Control",
-    "price": 49.99,
-    "originalPrice": 64.99,
+    "price": 3999,
+    "originalPrice": 5199,
     "discount": 23,
     "rating": 4.5,
     "reviewCount": 178,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Red", "hex": "#DC143C" },
-      { "name": "Blue", "hex": "#1E90FF" }
+      {
+        "name": "Red",
+        "hex": "#DC143C"
+      },
+      {
+        "name": "Blue",
+        "hex": "#1E90FF"
+      }
     ],
     "description": "High-speed 1:16 scale RC monster truck with 4WD, all-terrain tires, and 20 MPH top speed. Rechargeable battery with 30-minute run time.",
     "specs": {
@@ -943,7 +1212,7 @@
     "name": "Educational Wooden Puzzle Set (6 Puzzles)",
     "category": "Toys & Games",
     "subcategory": "Puzzles",
-    "price": 18.99,
+    "price": 1519,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -951,7 +1220,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Set of 6 colorful wooden puzzles featuring animals, numbers, and shapes. Chunky pieces perfect for little hands. Ages 2+.",
     "specs": {
@@ -966,7 +1237,7 @@
     "name": "Cuddly Giant Plush Bear, 24\"",
     "category": "Toys & Games",
     "subcategory": "Stuffed Animals",
-    "price": 29.99,
+    "price": 2399,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.9,
@@ -974,10 +1245,18 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Brown", "hex": "#8B4513" },
-      { "name": "Cream", "hex": "#FFFDD0" }
+      {
+        "name": "Brown",
+        "hex": "#8B4513"
+      },
+      {
+        "name": "Cream",
+        "hex": "#FFFDD0"
+      }
     ],
     "description": "Irresistibly soft 24-inch plush bear with embroidered eyes for safety. Machine washable and hypoallergenic. The perfect cuddle companion.",
     "specs": {
@@ -992,7 +1271,7 @@
     "name": "Young Scientist Experiment Kit (25 Experiments)",
     "category": "Toys & Games",
     "subcategory": "STEM",
-    "price": 24.99,
+    "price": 1999,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -1000,7 +1279,9 @@
     "badge": "NEW",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "25 exciting science experiments covering chemistry, physics, and biology. Includes all materials and an illustrated guide. Ages 8+.",
     "specs": {
@@ -1015,7 +1296,7 @@
     "name": "Vintage Denim Crossbody Bag",
     "category": "Clothing",
     "subcategory": "Bags",
-    "price": 34.99,
+    "price": 2799,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.3,
@@ -1023,10 +1304,18 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Light Wash", "hex": "#ADD8E6" },
-      { "name": "Dark Wash", "hex": "#36454F" }
+      {
+        "name": "Light Wash",
+        "hex": "#ADD8E6"
+      },
+      {
+        "name": "Dark Wash",
+        "hex": "#36454F"
+      }
     ],
     "description": "Casual denim crossbody bag with adjustable strap and multiple compartments. Fits essentials and a small tablet. Vintage-inspired style.",
     "specs": {
@@ -1041,18 +1330,26 @@
     "name": "Zen Ultrasonic Essential Oil Diffuser",
     "category": "Home & Kitchen",
     "subcategory": "Wellness",
-    "price": 34.99,
-    "originalPrice": 44.99,
+    "price": 2799,
+    "originalPrice": 3599,
     "discount": 22,
     "rating": 4.5,
     "reviewCount": 267,
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Wood Grain", "hex": "#DEB887" },
-      { "name": "White", "hex": "#FFFFFF" }
+      {
+        "name": "Wood Grain",
+        "hex": "#DEB887"
+      },
+      {
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
     ],
     "description": "300ml ultrasonic essential oil diffuser with 7-color LED light. Whisper-quiet operation, auto shut-off, and timer settings.",
     "specs": {
@@ -1067,7 +1364,7 @@
     "name": "Advanced Retinol Night Cream, 50ml",
     "category": "Beauty",
     "subcategory": "Skincare",
-    "price": 38.99,
+    "price": 3119,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.6,
@@ -1075,7 +1372,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Anti-aging retinol night cream with peptides and niacinamide. Reduces wrinkles, improves skin texture, and promotes cell renewal while you sleep.",
     "specs": {
@@ -1090,7 +1389,7 @@
     "name": "Organic Japanese Sencha Green Tea, 100 Bags",
     "category": "Grocery",
     "subcategory": "Beverages",
-    "price": 12.99,
+    "price": 1039,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.7,
@@ -1098,7 +1397,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Premium Japanese Sencha green tea in convenient tea bags. Light, grassy flavor with natural antioxidants. Individually wrapped for freshness.",
     "specs": {
@@ -1113,7 +1414,7 @@
     "name": "Pre-Seasoned Cast Iron Skillet, 12\"",
     "category": "Home & Kitchen",
     "subcategory": "Cookware",
-    "price": 44.99,
+    "price": 3599,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.8,
@@ -1121,7 +1422,9 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Classic 12-inch pre-seasoned cast iron skillet. Superior heat retention and even cooking. Oven safe up to 500°F. Built to last generations.",
     "specs": {
@@ -1136,18 +1439,27 @@
     "name": "SkyView Mini Drone with HD Camera",
     "category": "Electronics",
     "subcategory": "Drones",
-    "price": 79.99,
-    "originalPrice": 99.99,
+    "price": 6399,
+    "originalPrice": 7999,
     "discount": 20,
     "rating": 4.3,
     "reviewCount": 267,
     "badge": "SALE",
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg", "/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg",
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "White", "hex": "#F5F5F5" },
-      { "name": "Black", "hex": "#1C1C1C" }
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1C1C"
+      }
     ],
     "description": "Compact foldable drone with 1080p HD camera. Features GPS return home, gesture control, and 20-minute flight time. Perfect for beginners.",
     "specs": {
@@ -1163,7 +1475,7 @@
     "name": "Premium Non-Slip Yoga Mat, 6mm",
     "category": "Clothing",
     "subcategory": "Fitness",
-    "price": 39.99,
+    "price": 3199,
     "originalPrice": null,
     "discount": 0,
     "rating": 4.7,
@@ -1171,11 +1483,22 @@
     "badge": null,
     "inStock": true,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [
-      { "name": "Midnight Blue", "hex": "#191970" },
-      { "name": "Sage Green", "hex": "#9CAF88" },
-      { "name": "Lavender", "hex": "#E6E6FA" }
+      {
+        "name": "Midnight Blue",
+        "hex": "#191970"
+      },
+      {
+        "name": "Sage Green",
+        "hex": "#9CAF88"
+      },
+      {
+        "name": "Lavender",
+        "hex": "#E6E6FA"
+      }
     ],
     "description": "Extra-thick 6mm yoga mat with dual-layer non-slip surface. Eco-friendly TPE material, lightweight with carrying strap included.",
     "specs": {
@@ -1190,15 +1513,17 @@
     "name": "Rotating Bamboo Spice Rack with 16 Jars",
     "category": "Home & Kitchen",
     "subcategory": "Kitchen Organization",
-    "price": 42.99,
-    "originalPrice": 54.99,
+    "price": 3439,
+    "originalPrice": 4399,
     "discount": 22,
     "rating": 4.5,
     "reviewCount": 198,
     "badge": null,
     "inStock": false,
     "image": "/images/placeholder.svg",
-    "images": ["/images/placeholder.svg"],
+    "images": [
+      "/images/placeholder.svg"
+    ],
     "colors": [],
     "description": "Space-saving rotating spice rack with 16 labeled glass jars. Solid bamboo construction with smooth 360° swivel base.",
     "specs": {

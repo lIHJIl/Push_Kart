@@ -11,8 +11,11 @@ export function CartProvider({ children }) {
 
   // ── Toast Helper ──
   const showToast = useCallback((message, type = 'success') => {
-    setToast({ message, type, id: Date.now() });
-    setTimeout(() => setToast(null), 3000);
+    const id = Date.now();
+    setToast({ message, type, id });
+    setTimeout(() => {
+      setToast(prev => prev?.id === id ? null : prev);
+    }, 3000);
   }, []);
 
   // ── Actions ──
@@ -57,7 +60,7 @@ export function CartProvider({ children }) {
     (code) => {
       if (code.toUpperCase() === 'APP20') {
         setPromoCode('APP20');
-        showToast('Promo code APP20 applied! $50 off your order.', 'success');
+        showToast('Promo code APP20 applied! ₹4000 off your order.', 'success');
         return true;
       }
       showToast('Invalid promo code. Try "APP20".', 'error');
@@ -82,11 +85,11 @@ export function CartProvider({ children }) {
     [cartItems]
   );
 
-  const discount = useMemo(() => (promoCode === 'APP20' ? 50 : 0), [promoCode]);
+  const discount = useMemo(() => (promoCode === 'APP20' ? 4000 : 0), [promoCode]);
 
   const delivery = useMemo(() => {
     if (cartItems.length === 0) return 0;
-    return subtotal < 100 ? 12.5 : 0;
+    return subtotal < 8000 ? 1000 : 0;
   }, [subtotal, cartItems.length]);
 
   const total = useMemo(

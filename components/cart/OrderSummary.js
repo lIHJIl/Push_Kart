@@ -61,25 +61,25 @@ export default function OrderSummary({ subtotal = 0, discount = 0, delivery = 0,
       <div className="order-lines">
         <div className="order-line">
           <span>Subtotal ({itemCount} items)</span>
-          <span>${subtotal.toFixed(2)}</span>
+          <span>₹{subtotal.toFixed(2)}</span>
         </div>
         <div className="order-line discount-line">
           <span>Discount</span>
-          <span className="discount-value">-${discount.toFixed(2)}</span>
+          <span className="discount-value">-₹{discount.toFixed(2)}</span>
         </div>
         <div className="order-line">
           <span>
             Delivery
             <span className="material-symbols-outlined info-icon">info</span>
           </span>
-          <span>{delivery === 0 ? 'FREE' : `$${delivery.toFixed(2)}`}</span>
+          <span>{delivery === 0 ? 'FREE' : `₹${delivery.toFixed(2)}`}</span>
         </div>
       </div>
 
       {/* Total */}
       <div className="order-total">
         <span className="total-label">Total</span>
-        <span className="total-value">${total.toFixed(2)}</span>
+        <span className="total-value">₹{total.toFixed(2)}</span>
       </div>
 
       {/* Checkout Button */}

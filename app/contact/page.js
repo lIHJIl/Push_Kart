@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="contact-page">
+    <div className="contact-page fade-in-up">
       <ContactHero />
 
       <div className="contact-layout">

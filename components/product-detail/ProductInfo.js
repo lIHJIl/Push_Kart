@@ -43,10 +43,10 @@ export default function ProductInfo({ product }) {
 
       {/* Price Block */}
       <div className="product-price-block">
-        <span className="product-current-price">${product.price.toFixed(2)}</span>
+        <span className="product-current-price">₹{product.price.toFixed(2)}</span>
         {hasDiscount && (
           <>
-            <span className="product-original-price">${product.originalPrice.toFixed(2)}</span>
+            <span className="product-original-price">₹{product.originalPrice.toFixed(2)}</span>
             <span className="product-save-badge">Save {product.discount}%</span>
           </>
         )}

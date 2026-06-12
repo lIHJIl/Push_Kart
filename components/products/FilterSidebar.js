@@ -4,21 +4,32 @@ export default function FilterSidebar({
   categories = [],
   selectedCategories = [],
   onCategoryChange,
-  maxPrice = 500,
+  maxPrice = 40000,
   onPriceChange,
   minRating = 0,
   onRatingChange,
   inStockOnly = true,
   onStockChange,
   onApply,
+  onClose,
 }) {
-  const priceLabels = maxPrice >= 500 ? '$500+' : `$${maxPrice}`;
+  const priceLabels = maxPrice >= 40000 ? '₹40,000+' : `₹${maxPrice}`;
 
   return (
     <aside className="filter-sidebar" id="filter-sidebar">
       <div className="filter-header">
         <span className="material-symbols-outlined">tune</span>
         <h2 className="filter-title">Filter Products</h2>
+        {onClose && (
+          <button
+            type="button"
+            className="filter-close-btn"
+            aria-label="Close filters"
+            onClick={onClose}
+          >
+            <span className="material-symbols-outlined">close</span>
+          </button>
+        )}
       </div>
 
       {/* Category Filter */}
@@ -44,15 +55,15 @@ export default function FilterSidebar({
         <input
           type="range"
           min="0"
-          max="500"
-          step="10"
+          max="40000"
+          step="800"
           value={maxPrice}
           onChange={(e) => onPriceChange(Number(e.target.value))}
           className="price-range-slider"
           aria-label="Maximum price"
         />
         <div className="price-range-labels">
-          <span>$0</span>
+          <span>₹0</span>
           <span className="price-range-current">{priceLabels}</span>
         </div>
       </fieldset>

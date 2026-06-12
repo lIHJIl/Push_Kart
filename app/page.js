@@ -8,7 +8,7 @@ import DeliveryAnimation from './components/DeliveryAnimation';
 
 export default function HomePage() {
   return (
-    <>
+    <main className="fade-in-up">
       <HeroSection />
 
       <DeliveryAnimation />
@@ -18,6 +18,6 @@ export default function HomePage() {
       <TrendingSection />
       <TrustStrip />
       <PromoSection />
-    </>
+    </main>
   );
 }

@@ -37,7 +37,7 @@ export default async function ProductDetailPage({ params }) {
     .slice(0, 4);
 
   return (
-    <div className="product-detail-page">
+    <div className="product-detail-page fade-in-up">
       <Breadcrumb
         items={[
           { label: 'Home', href: '/' },

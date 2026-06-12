@@ -13,11 +13,12 @@ const PRODUCTS_PER_PAGE = 6;
 export default function ProductsPage() {
   // ── Filter State ──
   const [selectedCategories, setSelectedCategories] = useState([]);
-  const [maxPrice, setMaxPrice] = useState(500);
+  const [maxPrice, setMaxPrice] = useState(40000);
   const [minRating, setMinRating] = useState(0);
   const [inStockOnly, setInStockOnly] = useState(true);
   const [sortBy, setSortBy] = useState('recommended');
   const [currentPage, setCurrentPage] = useState(1);
+  const [isFilterOpen, setIsFilterOpen] = useState(false);
 
   // ── Filter Logic ──
   const filteredProducts = useMemo(() => {
@@ -113,10 +114,19 @@ export default function ProductsPage() {
 
   const handleApplyFilters = () => {
     setCurrentPage(1);
+    setIsFilterOpen(false);
+  };
+
+  const resetAllFilters = () => {
+    setSelectedCategories([]);
+    setMaxPrice(40000);
+    setMinRating(0);
+    setInStockOnly(false);
+    setSortBy('recommended');
   };
 
   return (
-    <div className="products-page">
+    <div className="products-page fade-in-up">
       <Breadcrumb
         items={[
           { label: 'Home', href: '/' },
@@ -124,7 +134,7 @@ export default function ProductsPage() {
         ]}
       />
 
-      <div className="products-layout">
+      <div className={`products-layout ${isFilterOpen ? 'mobile-filters-open' : ''}`}>
         <FilterSidebar
           categories={categories}
           selectedCategories={selectedCategories}
@@ -136,6 +146,7 @@ export default function ProductsPage() {
           inStockOnly={inStockOnly}
           onStockChange={handleStockChange}
           onApply={handleApplyFilters}
+          onClose={() => setIsFilterOpen(false)}
         />
 
         <div className="products-main">
@@ -145,26 +156,36 @@ export default function ProductsPage() {
             categoryName={categoryName}
             sortBy={sortBy}
             onSortChange={handleSortChange}
+            onFilterToggle={() => setIsFilterOpen((prev) => !prev)}
           />
           {filteredProducts.length === 0 ? (
-            <div className="no-results">
-              <span className="material-symbols-outlined no-results-icon">search_off</span>
-              <h3>No products match your filters</h3>
-              <p>Try adjusting your filters or browse all products.</p>
-              <button
-                type="button"
-                className="btn btn-ghost"
-                onClick={() => {
-                  setSelectedCategories([]);
-                  setMaxPrice(500);
-                  setMinRating(0);
-                  setInStockOnly(false);
-                  setSortBy('recommended');
-                  setCurrentPage(1);
-                }}
+            <div className="no-results-state">
+              <span
+                className="material-symbols-outlined no-results-icon"
+                aria-hidden="true"
               >
-                Reset Filters
-              </button>
+                filter_list_off
+              </span>
+              <h2 className="headline-md no-results-title">No products found</h2>
+              <p className="body-md no-results-subtitle">
+                No products match your current filters.
+                Try adjusting or clearing them.
+              </p>
+              <div className="no-results-actions">
+                <button
+                  className="btn-ghost"
+                  onClick={resetAllFilters}
+                >
+                  <span className="material-symbols-outlined">refresh</span>
+                  Reset All Filters
+                </button>
+                <button
+                  className="btn-primary"
+                  onClick={() => { resetAllFilters(); }}
+                >
+                  Browse All Products
+                </button>
+              </div>
             </div>
           ) : (
             <Pagination

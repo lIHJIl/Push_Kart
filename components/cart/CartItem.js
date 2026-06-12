@@ -58,9 +58,9 @@ export default function CartItem({ item }) {
             onDecrement={() => updateQuantity(product.id, quantity - 1, selectedColor)}
           />
           <div className="cart-item-price">
-            <span className="cart-item-total">${(product.price * quantity).toFixed(2)}</span>
+            <span className="cart-item-total">₹{(product.price * quantity).toFixed(2)}</span>
             {hasDiscount && quantity > 1 && (
-              <span className="cart-item-original">${(product.originalPrice * quantity).toFixed(2)}</span>
+              <span className="cart-item-original">₹{(product.originalPrice * quantity).toFixed(2)}</span>
             )}
           </div>
         </div>

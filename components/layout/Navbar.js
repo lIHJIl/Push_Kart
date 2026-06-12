@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCart } from '@/context/CartContext';
+import { useTheme } from '@/context/ThemeContext';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -16,6 +17,7 @@ const navLinks = [
 export default function Navbar() {
   const pathname = usePathname();
   const { cartCount } = useCart();
+  const { theme, toggleTheme } = useTheme();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
@@ -26,12 +28,22 @@ export default function Navbar() {
           <img
             src="/logo-cart.png"
             alt="PushKart Cart"
-            className="navbar-logo-icon"
+            className="navbar-logo-icon light-logo"
           />
           <img
             src="/logo-text.png"
             alt="PushKart Text"
-            className="navbar-logo-text"
+            className="navbar-logo-text light-logo"
+          />
+          <img
+            src="/logo-cart-dark.png"
+            alt="PushKart Cart Dark"
+            className="navbar-logo-icon dark-logo"
+          />
+          <img
+            src="/logo-text-dark.png"
+            alt="PushKart Text Dark"
+            className="navbar-logo-text dark-logo"
           />
         </Link>
 
@@ -52,6 +64,27 @@ export default function Navbar() {
 
         {/* Actions */}
         <div className="navbar-actions">
+          <button
+            className="theme-toggle-btn"
+            onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+            title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+          >
+            <span
+              className="material-symbols-outlined theme-toggle-icon theme-toggle-icon-sun"
+              aria-hidden="true"
+              style={{ fontVariationSettings: "'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20" }}
+            >
+              light_mode
+            </span>
+            <span
+              className="material-symbols-outlined theme-toggle-icon theme-toggle-icon-moon"
+              aria-hidden="true"
+              style={{ fontVariationSettings: "'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20" }}
+            >
+              dark_mode
+            </span>
+          </button>
           <Link href="/cart" className="navbar-action-btn" aria-label="Shopping cart">
             <span className="material-symbols-outlined">shopping_cart</span>
             {cartCount > 0 && (

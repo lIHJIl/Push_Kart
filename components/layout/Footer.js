@@ -66,7 +66,7 @@ export default function Footer() {
 
       {/* Copyright Bar */}
       <div className="footer-bottom">
-        <p>&copy; 2024 PushKart. All rights reserved.</p>
+        <p>&copy; 2026 PushKart. All rights reserved.</p>
         <div className="footer-payment">
           <span className="payment-badge">VISA</span>
           <span className="payment-badge">MC</span>
