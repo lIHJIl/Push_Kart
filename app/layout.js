@@ -1,12 +1,26 @@
-import { Plus_Jakarta_Sans } from 'next/font/google';
+import { Bricolage_Grotesque, DM_Sans, Outfit } from 'next/font/google';
 import ClientLayout from '@/components/layout/ClientLayout';
 import './globals.css';
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+const bricolageGrotesque = Bricolage_Grotesque({
   subsets: ['latin'],
-  weight: ['400', '600', '700', '800'],
+  weight: ['500', '600', '700', '800'],
   display: 'swap',
-  variable: '--font-plus-jakarta',
+  variable: '--font-display',
+});
+
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  display: 'swap',
+  variable: '--font-body',
+});
+
+const outfit = Outfit({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  display: 'swap',
+  variable: '--font-product',
 });
 
 export const metadata = {
@@ -16,7 +30,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={plusJakartaSans.variable} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${bricolageGrotesque.variable} ${dmSans.variable} ${outfit.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <script
           dangerouslySetInnerHTML={{ __html: `
@@ -36,7 +54,7 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
         />
       </head>
-      <body className={plusJakartaSans.className}>
+      <body>
         <ClientLayout>
           {children}
         </ClientLayout>

@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import ProductCard from '@/components/products/ProductCard';
 import products from '@/data/products.json';
 import ScrollReveal from '@/app/components/ScrollReveal';
@@ -19,6 +20,9 @@ export default function TrendingSection() {
             <h2 className="section-title">Trending Now</h2>
             <p className="section-subtitle">Discover what everyone&apos;s loving this week.</p>
           </div>
+          <Link href="/products" className="view-all-link">
+            View All <span className="material-symbols-outlined">arrow_forward</span>
+          </Link>
         </div>
       </ScrollReveal>
 

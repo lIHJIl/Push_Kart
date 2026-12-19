@@ -87,7 +87,7 @@ export default function DeliveryAnimation() {
       if (doorstep) doorstep.style.opacity = '1';
       if (check) { check.style.opacity = '1'; check.style.transform = 'scale(1)'; }
       if (progressFill) progressFill.style.width = '100%';
-      if (label) { label.textContent = '✅  Delivered! Enjoy your order.'; label.dataset.phase = 'delivered'; }
+      if (label) { label.textContent = 'Delivered! Enjoy your order.'; label.dataset.phase = 'delivered'; }
       return;
     }
 
@@ -169,13 +169,13 @@ export default function DeliveryAnimation() {
         label.dataset.phase = phase;
         switch (phase) {
           case 'pickup':
-            label.textContent = '📦  Picking up your order…';
+            label.textContent = 'Picking up your order…';
             break;
           case 'transit':
-            label.textContent = '🏍️  On the way to your doorstep!';
+            label.textContent = 'On the way to your doorstep!';
             break;
           case 'delivered':
-            label.textContent = '✅  Delivered! Enjoy your order.';
+            label.textContent = 'Delivered! Enjoy your order.';
             break;
         }
       }
@@ -392,7 +392,7 @@ export default function DeliveryAnimation() {
         {/* ── HUD: Status + Progress ─────────────────────── */}
         <div className="da-hud" aria-live="polite">
           <p ref={labelRef} className="da-label" data-phase="pickup">
-            📦  Picking up your order…
+            Picking up your order…
           </p>
           <div className="da-progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={100}>
             <div ref={progressFillRef} className="da-progress-fill" />

@@ -21,18 +21,19 @@ The primary purpose of PushKart is to provide a fully functional, highly interac
 PushKart is packed with features that prioritize user experience and modern web standards:
 
 - **Interactive Product Discovery:** Effortlessly browse products with a dynamic filtering system (by category, price range, stock status, and ratings) and robust sorting options.
-- **Seamless Cart Management:** A beautifully designed, scrollable shopping cart that updates in real-time. It includes a dynamic order summary, promotional code validation, and a custom "empty cart" illustration state.
-- **Premium User Interface:** Built without heavy styling frameworks—relying purely on meticulously crafted Vanilla CSS to deliver glassmorphism effects, smooth hover micro-animations, and vibrant, eye-catching color palettes.
-- **Elegant Page Transitions:** Every navigation step feels fluid, thanks to custom "fade-in-up" animations and route-level skeleton loading screens that prevent jarring visual jumps.
-- **Responsive & Accessible Design:** Fully optimized for all devices, from large desktop monitors down to mobile screens. Includes a seamless **Dark Mode** toggle that completely transforms the aesthetic without reloading the page.
-- **Helpful Notifications:** Global, slide-in toast notifications keep the user informed during actions like adding items to the cart, submitting contact forms, or applying promo codes.
+- **Seamless Cart Management:** A beautifully designed, scrollable shopping cart that updates in real-time. It includes a dynamic order summary, promotional code validation (`APP20` for ₹4,000 off), and a custom "empty cart" illustration state.
+- **Crafted User Interface & Typography:** Built in pure Vanilla CSS using custom design tokens, a distinctive 3-font pairing (**Bricolage Grotesque** for headings, **DM Sans** for general UI/body, **Outfit** with `tabular-nums` for products and pricing), solid semantic surfaces, and tactile button feedback.
+- **Smooth, Accessible Motion:** Custom easing curves (`--ease-out` / `--ease-in-out`), GPU-composited scroll reveals, touch-safe hover states (`@media (hover: hover) and (pointer: fine)`), and full `prefers-reduced-motion` support.
+- **Responsive & Accessible Design:** Fully optimized for desktop and mobile with high-contrast CTAs, themed selection/focus rings, and a seamless **Dark Mode** toggle that transforms the palette without reloading the page.
+- **Helpful Notifications:** Global, consistent toast notifications and direct Home CTA actions (e.g., applying `APP20` straight from the promo banner and copying it to the clipboard).
 
 ---
 
 ## 🛠️ Technologies Used
 
 - **Framework:** [Next.js (App Router)](https://nextjs.org/) — for robust routing, server-side rendering, and optimal performance.
-- **Styling:** Pure Vanilla CSS — demonstrating strong mastery over modern CSS variables, grids, flexbox, and keyframe animations without relying on external libraries like Tailwind or Bootstrap.
+- **Typography:** Google Fonts via `next/font/google` — **Bricolage Grotesque** (display/headings), **DM Sans** (UI/body), and **Outfit** (products/prices).
+- **Styling:** Pure Vanilla CSS — CSS custom properties for light/dark themes, custom easing tokens, grids, flexbox, and GPU-composited transitions without heavy CSS frameworks.
 - **Icons & Graphics:** Google Material Symbols (Outlined) and custom SVG illustrations.
 - **State Management:** React Context API (`CartContext`, `ThemeContext`) for lightweight, predictable global state handling.
 

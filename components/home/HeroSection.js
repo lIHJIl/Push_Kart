@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import ScrollReveal from '@/app/components/ScrollReveal';
 
 export default function HeroSection() {
@@ -16,14 +17,14 @@ export default function HeroSection() {
             Shop from thousands of products across daily essentials, electronics, and fashion. Fast, reliable delivery with a smile.
           </p>
           <div className="hero-actions">
-            <button type="button" className="btn btn-urgency">
+            <Link href="/products" className="btn btn-urgency">
               Start Shopping
               <span className="material-symbols-outlined">arrow_forward</span>
-            </button>
-            <button type="button" className="btn btn-ghost">
+            </Link>
+            <a href="#categories-section" className="btn btn-ghost">
               View Categories
               <span className="material-symbols-outlined">grid_view</span>
-            </button>
+            </a>
           </div>
           <div className="hero-trust">
             <div className="trust-item">
